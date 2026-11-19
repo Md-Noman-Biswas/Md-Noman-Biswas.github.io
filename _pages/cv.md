@@ -62,6 +62,11 @@ HSC, Science &middot; GPA **5.00 / 5.00**
   International Conference on Quantum Photonics, Artificial Intelligence & Networking (QPAIN)*,
   pp. 1–6. [DOI](https://doi.org/10.1109/qpain69676.2026.11545660)
 
+**Under Review**
+
+- *Second author* — "FULCRUM: Option-Contrastive Frame Selection for Long-Video Understanding."
+  Under review at **ICLR 2027**.
+
 **Manuscript in Preparation**
 
 - *First author* — "JTADC-Net: An Adversarial Joint Task-Aware Denoising and Classification Network
