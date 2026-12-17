@@ -48,6 +48,9 @@ HSC, Science &middot; GPA **5.00 / 5.00**
 
 **Publications**
 
+- *Second author* — "FULCRUM: Option-Contrastive Frame Selection for Long-Video Understanding."
+  Accepted at **ICLR 2027**.
+
 - *First author* — "Which Reliability Signal to Trust? Output vs. Representation Space Uncertainty
   Under Distribution Shift in Pathology Foundation Models." Accepted at the **MI4MedFM Workshop,
   MICCAI 2026**. [Code](https://github.com/shadril238/trustshift-pfm)
@@ -61,11 +64,6 @@ HSC, Science &middot; GPA **5.00 / 5.00**
   Image Classification Using U-Net GAN Denoising and Vision Transformer." *2026 IEEE 2nd
   International Conference on Quantum Photonics, Artificial Intelligence & Networking (QPAIN)*,
   pp. 1–6. [DOI](https://doi.org/10.1109/qpain69676.2026.11545660)
-
-**Under Review**
-
-- *Second author* — "FULCRUM: Option-Contrastive Frame Selection for Long-Video Understanding."
-  Under review at **ICLR 2027**.
 
 **Manuscript in Preparation**
 

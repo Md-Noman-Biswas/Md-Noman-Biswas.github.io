@@ -1,5 +1,7 @@
 # Recent news — edited from the admin panel (/admin/).
 # Each item: a short date label + text (basic HTML like <strong>/<em> allowed).
+- date: "Dec 2026"
+  text: 'Our paper <em>FULCRUM: Option-Contrastive Frame Selection for Long-Video Understanding</em>, which I co-authored, was accepted at <strong>ICLR 2027</strong>.'
 - date: "2026"
   text: "First-author paper accepted at the <strong>MI4MedFM Workshop, MICCAI 2026</strong> — \"Which Reliability Signal to Trust? Output vs. Representation Space Uncertainty Under Distribution Shift in Pathology Foundation Models\"."
 - date: "Jul 2026"
